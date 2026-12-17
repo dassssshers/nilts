@@ -19,7 +19,7 @@ runs:
       with:
         config: ./pubspec.yaml
     - name: Download Melos and bootstrap
-      uses: bluefireteam/melos-action@70965d09a7f2bf831b220c19a006cccf1dafbda1 # v3
+      uses: bluefireteam/melos-action@97234e288bb35920b8bf031e34f3abd345634ec2 # v3
       with:
         melos-version: ${{ steps.version.outputs.outputs['dev_dependencies']['melos'] }}
         run-bootstrap: true
